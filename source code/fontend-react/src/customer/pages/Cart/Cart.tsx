@@ -101,7 +101,7 @@ const Cart = () => {
                       disabled={couponCode ? false : true}
                       size="small"
                     >
-                      Aplly
+                      Apply
                     </Button>
                   </div>
                 ) : (

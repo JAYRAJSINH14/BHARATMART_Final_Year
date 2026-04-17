@@ -27,11 +27,6 @@ const paymentGatwayList = [
         image: "https://razorpay.com/newsroom-content/uploads/2020/12/output-onlinepngtools-1-1.png",
         label: "Razarpay"
     },
-    {
-        value: "STRIPE",
-        image: "/stripe_logo.png",
-        label: "Stripe"
-    }
 ]
 const AddressPage = () => {
     const navigate = useNavigate()
@@ -69,7 +64,7 @@ const AddressPage = () => {
                 <div className="col-span-2 space-y-5">
 
                     <div className='flex justify-between items-center'>
-                        <span className='font-semibold'>Select Dilivery Address</span>
+                        <span className='font-semibold'>Select Delivery Address</span>
                         <Button onClick={handleOpen} variant='outlined'>Add New Address</Button>
 
                     </div>
@@ -91,7 +86,7 @@ const AddressPage = () => {
                 </div>
                 <div className="col-span-1 text-sm space-y-3 ">
                     <section className='space-y-3 border p-5 rounded-md'>
-                        <h1 className='text-primary-color font-medium pb-2 text-center'>Chose Payment Gatway</h1>
+                        <h1 className='text-primary-color font-medium pb-2 text-center'>Choose Payment Gatway</h1>
 
                         <RadioGroup
                             row
